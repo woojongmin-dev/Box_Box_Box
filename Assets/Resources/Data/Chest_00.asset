@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b78f980023e04cd49a27e2f343170cac, type: 3}
+  m_Name: Chest_00
+  m_EditorClassIdentifier: Assembly-CSharp::PieceData
+  <Type>k__BackingField: 0
+  <Sprite>k__BackingField: {fileID: -5281422124547630143, guid: 5bb8e823683df4446bda31df959789a0, type: 3}
+  <AC>k__BackingField: {fileID: 9100000, guid: e80b4054df7718a4782f8819a715e5cb, type: 2}
